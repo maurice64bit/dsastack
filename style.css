@@ -44,11 +44,11 @@ body::before {
 }
 
 .container {
-    max-width: 800px;
+    max-width: 700px;
     width: 95%;
     background: rgba(255, 255, 255, 0.95);
     backdrop-filter: blur(10px);
-    padding: 40px;
+    padding: 20px;
     border-radius: var(--border-radius);
     box-shadow: 
         0 25px 50px var(--shadow),
@@ -67,12 +67,12 @@ body::before {
 
 .header {
     text-align: center;
-    margin-bottom: 40px;
+    margin-bottom: 25px;
 }
 
 .header h1 {
     color: var(--dark-text);
-    font-size: 3em;
+    font-size: 2em;
     margin: 0;
     text-shadow: 2px 2px 4px var(--shadow);
     position: relative;
@@ -107,17 +107,17 @@ body::before {
     display: flex;
     justify-content: center;
     align-items: center;
-    margin-bottom: 40px;
+    margin-bottom: 20px;
     flex-wrap: wrap;
-    gap: 15px;
+    gap: 10px;
 }
 
 input {
-    padding: 15px 20px;
-    width: 280px;
+    padding: 10px 12px;
+    width: 250px;
     border: 2px solid #e0e0e0;
     border-radius: 30px;
-    font-size: 18px;
+    font-size: 14px;
     transition: var(--transition);
     background: var(--light-bg);
 }
@@ -130,13 +130,13 @@ input:focus {
 }
 
 button {
-    padding: 15px 25px;
+    padding: 10px 15px;
     cursor: pointer;
     background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
     color: white;
     border: none;
     border-radius: 30px;
-    font-size: 16px;
+    font-size: 12px;
     font-weight: bold;
     transition: var(--transition);
     box-shadow: 0 5px 15px var(--shadow);
@@ -170,23 +170,23 @@ button:active {
 
 .operations {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-    gap: 15px;
-    margin-bottom: 40px;
-    max-width: 600px;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 10px;
+    margin-bottom: 25px;
+    max-width: 500px;
     margin-left: auto;
     margin-right: auto;
 }
 
 .display {
-    margin-top: 40px;
+    margin-top: 25px;
 }
 
 h2 {
     text-align: center;
     color: var(--dark-text);
-    margin-bottom: 25px;
-    font-size: 1.8em;
+    margin-bottom: 15px;
+    font-size: 1.2em;
     position: relative;
 }
 
@@ -227,10 +227,10 @@ h2::after {
 
 #stackList li {
     background: linear-gradient(135deg, var(--light-bg) 0%, #e9ecef 100%);
-    margin: 15px 0;
-    padding: 20px 25px;
+    margin: 8px 0;
+    padding: 12px 15px;
     border-radius: 12px;
-    border-left: 6px solid var(--primary-color);
+    border-left: 5px solid var(--primary-color);
     transition: var(--transition);
     position: relative;
     box-shadow: 0 4px 12px rgba(0,0,0,0.05);
@@ -294,11 +294,11 @@ h2::after {
 }
 
 #message {
-    margin-top: 40px;
+    margin-top: 20px;
     text-align: center;
     font-weight: bold;
     color: var(--dark-text);
-    padding: 20px;
+    padding: 12px;
     background: linear-gradient(135deg, var(--light-bg) 0%, #e9ecef 100%);
     border-radius: 12px;
     border: 2px solid transparent;
@@ -314,11 +314,11 @@ h2::after {
 
 .footer {
     text-align: center;
-    margin-top: 40px;
-    padding-top: 20px;
+    margin-top: 25px;
+    padding-top: 15px;
     border-top: 1px solid #e0e0e0;
     color: #666;
-    font-size: 14px;
+    font-size: 12px;
 }
 
 .footer::before {
